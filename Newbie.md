@@ -63,6 +63,15 @@ ___
 2. **Search**: make sure you're on the "Code" page. Click "Go to file" above the file tree. Input Namespace Lookup. The input box is next to "Add file ▼", please select there if focus is lost.
 3. **Find file**: if the list below shows a file that matches the "file path", select it and skip to the next section "commit changes", otherwise continue with step 4.
 4. **New file**: select "Code" in the navigation bar to return to the home page and open the `Languages` directory. Select "Add file">"Create new file" in the upper right corner, and in the input box of "Name your file", enter `{Your language to translate}.json`.`{Your language to translate}` must follow the ISO specification.(language_(COUNTRY or REGION).json)
+
+(For people who read this by a translator, you might not know the clear file name standard. Look at below:
+
+Samples: []-optional, a\~z-lowercase letters, A\~Z-uppercase letters.
+
+*language*\_**COUNTRY**.json or *language*\_**REGION**.json
+
+e.g. *zh*\_**CN**.json *en*\_**US**.json 
+
 ### Commit changes
 1. **Enter editing**: click the pen shape in the upper right corner of the file to enter editing. If a new file is created, it is already in editing.
 2. **Make changes**: make the changes you want. For example, paste the whole local translation document.
